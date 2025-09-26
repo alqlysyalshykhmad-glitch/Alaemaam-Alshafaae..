@@ -1,0 +1,20 @@
+/* body{
+
+  background-color:aquamarine ;
+} */
+/* body{
+
+  background-color: rgb(253, 253, 253);
+
+  label{
+  color: rgb(0, 0, 0);
+}
+}
+body:has(input:checked){
+
+  background-color: rgb(4, 53, 50);
+  label{
+    color: rgb(197, 145, 145);
+  }
+
+} */

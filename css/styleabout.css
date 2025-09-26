@@ -1,0 +1,53 @@
+
+
+.my-list{
+    list-style-type: none;
+    width: 100px;
+    background-color: cadetblue;
+    margin: 0;
+    padding: 0;
+    border-radius: 8px;
+    overflow:hidden;
+
+}
+
+.my-list li{
+
+    border-bottom: 1px blue solid;
+    padding: 14px 12px;
+    transition: background-color 0.5s , color 0.25s;
+
+}
+
+.my-list li:hover{
+
+    cursor: pointer;
+    background-color: blueviolet;
+    color: white;
+}
+
+.my-list2{
+    list-style-type: none;
+    width: 100px;
+    background-color: cadetblue;
+    margin: 0;
+    padding: 0;
+    border-radius: 8px;
+    overflow:hidden;
+
+}
+
+.my-list2 li{
+
+    border-bottom: 1px blue solid;
+    padding: 14px 12px;
+    transition: background-color 0.5s , color 0.25s;
+
+}
+
+.my-list2 li:hover{
+
+    cursor: pointer;
+    background-color: blueviolet;
+    color: white;
+}
